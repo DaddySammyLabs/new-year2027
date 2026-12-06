@@ -1,6 +1,8 @@
-# Sahid Zarafshon New Year 2027
+# ❄️ New Year Celebration — Sahid Zarafshon 2027
 
-A modern and elegant wedding invitation website built with React. The application provides a beautiful digital invitation where guests can explore wedding details, view the event schedule, find the venue, and confirm their attendance.
+A premium, multilingual landing page for the New Year children's celebration at **Sahid Zarafshon Hotel**, Bukhara, Uzbekistan.
+
+Built with React and Vite, featuring elegant emerald green and gold aesthetics, smooth animations, responsive layouts, and multilingual support.
 
 ## 🚀 Live Demo
 
@@ -10,233 +12,256 @@ Repository: [GitHub repository URL](https://github.com/DaddySammyLabs/new-year20
 
 ## 📸 Preview
 
-![Pizza Shop - Home](src/assets/images/pizzaHouse_home.png)
-![Pizza Shop - Orders](src/assets/images/pizzaHouse_orders.png)
+![SZ New Year 2027 - Hero](src/assets/images/new_year2027.png)
+![SZ New Year 2027 - Program](src/assets/images/new_year20271.png)
+![SZ New Year 2027 - VideoNavigation](src/assets/images/new_year20272.png)
+![SZ New Year 2027 - Booking](src/assets/images/new_year20273.png)
 
-## Основные возможности проекта
+## ✨ Features
 
-### 🍕 Pizza Catalog — каталог пиццы.
-
-- Displaying pizzas with images, descriptions, and prices.
-- Filtering pizzas by categories.
-- Highlighting popular pizzas.
-- Loading and error states.
-
-### 🛒 Shopping Cart — корзина покупок.
-
-- Adding pizzas to the cart.
-- Increasing and decreasing product quantities.
-- Removing individual products.
-- Calculating the total number of items.
-- Calculating the total price.
-- Clearing the shopping cart.
-- Synchronizing cart data with the server.
-
-### 📦 Order Management — управление заказами.
-
-- Creating new orders.
-- Saving orders on the server.
-- Managing order information.
-- Viewing order history.
-- Preventing duplicate order processing.
-
-### 🚚 Delivery System — система доставки.
-
-- Displaying active delivery orders.
-- Automatic delivery status checking.
-- Simulated delivery time.
-- Automatically transferring completed orders to order history.
-- Updating delivery information.
-
-### ✨ Features
-
-- 🍕 Browse the pizza catalog.
-- 🔎 Filter pizzas by category.
-- 🔥 Highlight popular pizzas.
-- 🛒 Add and remove products from the shopping cart.
-- ➕ Increase product quantity.
-- ➖ Decrease product quantity.
-- 🧹 Clear the shopping cart.
-- 💰 Calculate the total cart price.
-- 📦 Create and manage orders.
-- 🚚 Track active deliveries.
-- 🔄 Automatically process completed deliveries.
-- 📋 View order history.
-- 🌙 Switch between light and dark themes.
-- 🌐 Multilingual interface.
-- ⏳ Loading and error states.
-- 📱 Responsive layout for different screen sizes.
-- 🧩 Reusable React components.
+- 🎄 Premium Christmas and New Year design
+- 📱 Fully responsive — mobile, tablet, and desktop
+- 🌍 Multilingual support: Russian, Uzbek, and English
+- 🎨 Dark emerald green and gold color palette
+- 🎬 Video presentation with modal player
+- 🗺️ Google Maps integration
+- 📍 Yandex Maps navigation
+- 📞 Direct phone booking
+- 💬 WhatsApp contact
+- ✨ Smooth animations with Framer Motion
+- 🧭 Fixed bottom navigation
+- 🎁 Interactive program sections
 
 ## 🛠️ Tech Stack
 
-### ⚛️ Core
-
-- **React**
-- **JavaScript (ES6+)**
-- **Vite**
-- **React Router**
-
-### 🎨 Styling
-
-- **CSS Modules**
-- **Global CSS**
-
-### 🧠 State & Logic
-
-**React Hooks**
-**Context API**
-**Custom Hooks**
-**useState**
-**useEffect**
-**useCallback**
-**useRef**
-
-### 🌐 API & Data Fetching
-
-**Axios**
-**REST API**
-**AbortController**
-
-### 📦 Backend
-
-**Mokky.dev — backend service for storing and managing application data.**
-
----
-
-## 🧠 Architecture
-
-The application is organized around reusable components and custom hooks.
-
-The main goal was to keep UI components focused on presentation while moving reusable business logic into separate hooks.
-
-```
-User Interaction
-        │
-        ▼
-    React Components
-        │
-        ▼
-     AppContext
-        │
-        ▼
-    useAppState
-        │
-        ├── useLanguage
-        ├── useTheme
-        ├── useCategories
-        ├── useCart
-        └── useOrders
-        │
-        ▼
-    Axios API Layer
-        │
-        ▼
-      Mokky.dev
-
-```
-
-## Application State
-
-useAppState.js acts as a central layer that combines different pieces of application logic.
-
-Instead of keeping all logic inside App.jsx, functionality is divided between specialized hooks.
-
-For example:
-
-```
-useAppState
-├── useLanguage
-├── useTheme
-├── useCategories
-├── useCart
-└── useOrders
-
-```
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS Modules
+- Framer Motion
+- Lucide React
 
 ## 📁 Project Structure
 
 ```
-src/
-├── api/
-│   └── ...
+
+new-year/
 │
-├── assets/
-│   └── styles/
-│       └── App.module.css
+├── public/
+│   ├── favicon.ico
+│   ├── logo.png
+│   └── robots.txt
 │
-├── components/
-│   ├── screens/
-│   │   ├── header/
-│   │   └── hero/
+├── src/
 │   │
-│   └── ui/
-│       ├── categories/
-│       └── pizza-card/
-│
-├── context/
-│   └── AppContext.jsx
-│
-├── hooks/
-│   ├── api/
-│   │   ├── useCart.js
-│   │   └── useFetch.js
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── hero.jpg
+│   │   │   ├── about.jpg
+│   │   │   ├── video-cover.jpg
+│   │   │   └── logo.png
+│   │   │
+│   │   └── videos/
+│   │       └── new-year.mp4
 │   │
-│   ├── providers/
+│   ├── components/
+│   │   │
+│   │   ├── Hero/
+│   │   │   ├── Hero.jsx
+│   │   │   └── Hero.module.css
+│   │   │
+│   │   ├── Navigation/
+│   │   │   ├── Navigation.jsx
+│   │   │   └── Navigation.module.css
+│   │   │
+│   │   ├── LanguageModal/
+│   │   │   ├── LanguageModal.jsx
+│   │   │   └── LanguageModal.module.css
+│   │   │
+│   │   ├── Program/
+│   │   │   ├── Program.jsx
+│   │   │   └── Program.module.css
+│   │   │
+│   │   ├── About/
+│   │   │   ├── About.jsx
+│   │   │   └── About.module.css
+│   │   │
+│   │   ├── VideoSection/
+│   │   │   ├── VideoSection.jsx
+│   │   │   └── VideoSection.module.css
+│   │   │
+│   │   ├── Location/
+│   │   │   ├── Location.jsx
+│   │   │   └── Location.module.css
+│   │   │
+│   │   └── Booking/
+│   │       ├── Booking.jsx
+│   │       └── Booking.module.css
+│   │
+│   ├── hooks/
 │   │   ├── useLanguage.js
-│   │   └── useTheme.js
+│   │   └── useNavigation.js
 │   │
-│   ├── useAppState.js
-│   ├── useCategories.js
-│   └── useOrders.js
-│
-├── pages/
-│   ├── home/
+│   ├── locales/
+│   │   ├── texts.js
+│   │   ├── ruTexts.js
+│   │   ├── uzTexts.js
+│   │   └── enTexts.js
+│   │
+│   ├── pages/
 │   │   └── Home.jsx
 │   │
-│   ├── cart/
-│   │   └── CartPage.jsx
-│   │
-│   ├── delivery/
-│   │   └── DeliveryPage.jsx
-│   │
-│   └── orders/
-│       └── OrdersPage.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
 │
-├── App.jsx
-└── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── .gitignore
 
-public/
-└── ...
 
 ```
 
-### 💻 Installation
+## 🚀 Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
-git clone https://github.com/DaddySammyLabs/pizza-shop.git
+```bash
+git clone YOUR_REPOSITORY_URL
+cd new-year
+```
 
-Navigate to the project:
+### 2. Install dependencies
 
-`cd react-sneaker-store`
+```bash
+npm install
+```
 
-Install dependencies:
+### 3. Install additional libraries
 
-`npm install`
+```bash
+npm install lucide-react framer-motion
+```
 
-Start the development server:
+### 4. Start development server
 
-`npm run dev`
+```bash
+npm run dev
+```
 
-Build the project for production:
+### 5. Build for production
 
-`npm run build`
+```bash
+npm run build
+```
 
-## 👨‍💻 About
+### 6. Preview production build
 
-This project is part of my frontend development portfolio.
+```bash
+npm run preview
+```
 
-I built it to gain practical experience with React architecture, state management, custom hooks, routing, reusable components, and interactive UI development.
+## 🌍 Language Support
 
-The main focus was not only on making the interface work, but also on learning how to organize application logic into independent and reusable parts.
+The website supports three languages:
+
+| Language | Code |
+| -------- | ---- |
+| Russian  | RU   |
+| Uzbek    | UZ   |
+| English  | EN   |
+
+Translations are managed inside the `src/locales/` directory.
+
+```javascript
+const texts = {
+  ru: ruTexts,
+  uz: uzTexts,
+  en: enTexts,
+};
+
+export default texts;
+```
+
+Language switching is handled through a custom React Hook.
+
+## 🎨 Design System
+
+| Property      | Value            |
+| ------------- | ---------------- |
+| Primary Green | `#10251e`        |
+| Light Green   | `#1b382c`        |
+| Gold          | `#d6b36a`        |
+| Light Gold    | `#ead5a3`        |
+| Cream         | `#f5f0e5`        |
+| Font          | DM Sans          |
+| Heading Font  | Playfair Display |
+
+## 🎉 Event Information
+
+**Event:** New Year Children's Celebration
+
+**Venue:** Sahid Zarafshon Hotel
+
+**Location:** Allama Muhammad Iqbal Street, 7, Bukhara, Uzbekistan
+
+**Dates:** December 25–30
+
+**Time:** 12:00
+
+**Booking Phone:** +998 95 605 00 05
+
+## 🗺️ Location
+
+- [Google Maps](https://www.google.com/maps?q=39.761720,64.426876)
+- [Yandex Maps](https://yandex.com/maps/?ol=geo&text=Allama%20Muhammad%20Iqbal%20Street,%207&sll=64.426876,39.761720&sspn=0.006337,0.008211)
+
+## 📱 Responsive Design
+
+Optimized for:
+
+- iPhone and Android smartphones
+- Tablets
+- MacBook and desktop screens
+
+## 📦 Deployment
+
+The project can be deployed using:
+
+- Vercel
+- Netlify
+- Any static hosting provider supporting Vite builds
+
+Build command:
+
+```bash
+npm run build
+```
+
+Output directory:
+
+```text
+dist/
+```
+
+## 👨‍💻 Development
+
+The project follows a component-based architecture.
+
+- Each section has its own React component.
+- Component styles are separated using CSS Modules.
+- Shared logic is organized in custom Hooks.
+- All translations are stored separately.
+- The Home page combines all website sections.
+
+## 📄 License
+
+This project was developed for Sahid Zarafshon Hotel.
+
+All rights reserved.
+
+---
+
+**Made with ❤️ for Sahid Zarafshon Hotel — Bukhara, Uzbekistan.**
