@@ -1,0 +1,283 @@
+.program {
+  position: relative;
+  padding: 120px 0 110px;
+  overflow: hidden;
+
+  background: #10251e;
+  color: var(--cream);
+}
+
+.program::before {
+  content: "";
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  top: 10%;
+  right: -250px;
+
+  background: rgba(214, 179, 106, 0.07);
+  filter: blur(120px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  width: min(90%, 1150px);
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.heading h2 {
+  margin-top: 24px;
+
+  font-family: "Playfair Display", serif;
+  font-size: clamp(35px, 5vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.heading p {
+  margin-top: 15px;
+
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 25px;
+
+  color: var(--gold);
+}
+
+.divider span {
+  width: 45px;
+  height: 1px;
+  background: rgba(214, 179, 106, 0.5);
+}
+
+/* Cards */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card {
+  position: relative;
+  min-height: 285px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 25px 22px;
+
+  overflow: hidden;
+
+  background: linear-gradient(145deg, #1b382c, #132b22);
+
+  border: 1px solid rgba(214, 179, 106, 0.2);
+
+  transition:
+    border-color 0.3s,
+    background 0.3s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  background: linear-gradient(145deg, #254534, #163126);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.number {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+}
+
+.cardStar {
+  color: rgba(214, 179, 106, 0.6);
+}
+
+.iconBox {
+  width: 65px;
+  height: 65px;
+
+  display: grid;
+  place-items: center;
+
+  margin-top: 32px;
+
+  color: var(--gold);
+
+  border: 1px solid rgba(214, 179, 106, 0.35);
+  border-radius: 50%;
+
+  background: rgba(214, 179, 106, 0.05);
+}
+
+.cardContent {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.cardContent h3 {
+  max-width: 230px;
+
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.cardLine {
+  display: block;
+
+  width: 35px;
+  height: 1px;
+
+  margin-top: 17px;
+
+  background: var(--gold);
+  transition: width 0.3s;
+}
+
+.card:hover .cardLine {
+  width: 65px;
+}
+
+.cardDecoration {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+
+  color: rgba(214, 179, 106, 0.12);
+  font-size: 35px;
+}
+
+/* Bottom text */
+
+.bottomText {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  margin-top: 60px;
+
+  color: rgba(214, 179, 106, 0.7);
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-align: center;
+}
+
+.bottomText span {
+  color: var(--gold);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    min-height: 260px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .program {
+    padding: 85px 0 90px;
+  }
+
+  .container {
+    width: 88%;
+  }
+
+  .heading {
+    margin-bottom: 40px;
+  }
+
+  .heading h2 {
+    font-size: 35px;
+  }
+
+  .heading p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  /* Одна колонка на мобильных */
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    min-height: 190px;
+    padding: 22px 24px;
+  }
+
+  .iconBox {
+    width: 52px;
+    height: 52px;
+    margin-top: 20px;
+  }
+
+  .iconBox svg {
+    width: 24px;
+  }
+
+  .cardContent {
+    padding-top: 22px;
+  }
+
+  .cardContent h3 {
+    font-size: 19px;
+    max-width: 280px;
+  }
+
+  .number {
+    font-size: 15px;
+  }
+
+  .bottomText {
+    gap: 8px;
+    margin-top: 40px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+}

@@ -1,0 +1,160 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+}
+
+.modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 410px;
+
+  padding: 38px 30px 25px;
+
+  color: var(--cream);
+  background: #142e24;
+
+  border: 1px solid rgba(214, 179, 106, 0.35);
+  border-radius: 22px;
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  display: grid;
+  place-items: center;
+
+  width: 35px;
+  height: 35px;
+
+  color: var(--gold);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(214, 179, 106, 0.2);
+  border-radius: 50%;
+}
+
+.heading {
+  text-align: center;
+}
+
+.heading > svg {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.heading > span {
+  display: block;
+
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.heading h2 {
+  margin: 15px 0 8px;
+
+  font-family: "Playfair Display", serif;
+  font-size: 29px;
+  font-weight: 400;
+}
+
+.heading p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.languages {
+  display: grid;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  padding: 15px;
+
+  text-align: left;
+  color: var(--cream);
+
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+
+  transition: 0.25s;
+}
+
+.language:hover,
+.selected {
+  border-color: var(--gold);
+  background: rgba(214, 179, 106, 0.08);
+}
+
+.languageInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.languageInfo strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.languageInfo span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.check {
+  display: grid;
+  place-items: center;
+
+  width: 25px;
+  height: 25px;
+
+  color: var(--green);
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.footer {
+  margin-top: 30px;
+  padding-top: 20px;
+
+  text-align: center;
+  color: #89978d;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 400px) {
+  .modal {
+    padding: 35px 20px 22px;
+  }
+
+  .heading h2 {
+    font-size: 25px;
+  }
+}

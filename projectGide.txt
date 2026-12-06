@@ -1,0 +1,52 @@
+
+Шаг 1. Установим библиотеки
+Находясь в корне проекта new-year, выполни:
+npm install
+npm install lucide-react framer-motion
+
+Шаг 2. Создадим папки и файлы
+Выполни эту команду в терминале:
+mkdir -p src/assets/images
+mkdir -p src/assets/videos
+mkdir -p src/components/{Hero,Navigation,LanguageModal,Program,About,Location,Booking}
+mkdir -p src/hooks
+mkdir -p src/locales
+mkdir -p src/pages
+
+Теперь создадим файлы:
+touch src/pages/Home.jsx
+touch src/hooks/useLanguage.js
+touch src/hooks/useNavigation.js
+
+touch src/locales/texts.js
+touch src/locales/ruTexts.js
+touch src/locales/uzTexts.js
+touch src/locales/enTexts.js
+
+touch src/components/Hero/Hero.jsx
+touch src/components/Hero/Hero.module.css
+
+touch src/components/Navigation/Navigation.jsx
+touch src/components/Navigation/Navigation.module.css
+
+touch src/components/LanguageModal/LanguageModal.jsx
+touch src/components/LanguageModal/LanguageModal.module.css
+
+touch src/components/Program/Program.jsx
+touch src/components/Program/Program.module.css
+
+touch src/components/About/About.jsx
+touch src/components/About/About.module.css
+
+touch src/components/Location/Location.jsx
+touch src/components/Location/Location.module.css
+
+touch src/components/Booking/Booking.jsx
+touch src/components/Booking/Booking.module.css
+
+Шаг 3. Проверим структуру
+Выполни:
+tree src 
+
+Если команда tree не установлена, используй:
+find src -maxdepth 3 -type f
