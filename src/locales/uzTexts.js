@@ -53,6 +53,13 @@ const uzTexts = {
     limited: "Joylar soni cheklangan",
     footer: "Barcha huquqlar himoyalangan",
   },
+
+  video: {
+    title: "Bayram muhitini his eting",
+    description: "Sahid Zarafshon yangi yil ertagi olamiga sayohat qiling.",
+    playTitle: "Sehrli lahzalar",
+    play: "Videoni ko'rish",
+  },
 };
 
 export default uzTexts;

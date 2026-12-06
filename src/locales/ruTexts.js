@@ -53,6 +53,13 @@ const ruTexts = {
     limited: "Места ограничены",
     footer: "Все права защищены",
   },
+
+  video: {
+    title: "Почувствуйте атмосферу праздника",
+    description: "Загляните в мир новогодней сказки Sahid Zarafshon.",
+    playTitle: "Время волшебства",
+    play: "Смотреть видео",
+  },
 };
 
 export default ruTexts;

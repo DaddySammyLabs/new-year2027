@@ -53,6 +53,13 @@ const enTexts = {
     limited: "Limited availability",
     footer: "All rights reserved",
   },
+
+  video: {
+    title: "Feel the magic of Christmas",
+    description: "Discover the New Year magic of Sahid Zarafshon.",
+    playTitle: "A magical moment",
+    play: "Watch video",
+  },
 };
 
 export default enTexts;

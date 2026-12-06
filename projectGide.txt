@@ -44,9 +44,19 @@ touch src/components/Location/Location.module.css
 touch src/components/Booking/Booking.jsx
 touch src/components/Booking/Booking.module.css
 
+
 Шаг 3. Проверим структуру
 Выполни:
 tree src 
 
 Если команда tree не установлена, используй:
 find src -maxdepth 3 -type f
+
+
+Шаг 4 (отдельное создание).
+Step -> creating VideoSection
+
+mkdir -p src/components/VideoSection
+
+touch src/components/VideoSection/VideoSection.jsx
+touch src/components/VideoSection/VideoSection.module.css
