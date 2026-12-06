@@ -48,6 +48,10 @@ const uzTexts = {
     description: "Joylar soni cheklangan. Chiptalarni oldindan band qiling.",
     button: "Bron qilish uchun qo‘ng‘iroq qiling",
     phone: "+998 95 605 00 05",
+
+    whatsapp: "WhatsApp orqali yozish",
+    limited: "Joylar soni cheklangan",
+    footer: "Barcha huquqlar himoyalangan",
   },
 };
 

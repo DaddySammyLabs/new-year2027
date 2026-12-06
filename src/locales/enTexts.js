@@ -48,6 +48,10 @@ const enTexts = {
     description: "Seats are limited. Book your tickets in advance.",
     button: "Call to book",
     phone: "+998 95 605 00 05",
+
+    whatsapp: "Write on WhatsApp",
+    limited: "Limited availability",
+    footer: "All rights reserved",
   },
 };
 
